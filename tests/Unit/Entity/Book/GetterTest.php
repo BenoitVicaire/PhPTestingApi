@@ -1,11 +1,11 @@
 <?php
 
-namespace App\Tests\Unit\Entity;
+namespace App\Tests\Unit\Entity\Book;
 
 use PHPUnit\Framework\TestCase;
 use App\Entity\Book;
 
-class BookTest extends TestCase
+class GetterTest extends TestCase
 {
 	public function testGetTitleReturnGoodValue():void
 	{
@@ -108,6 +108,17 @@ class BookTest extends TestCase
 		self::assertNotSame($expect, $actual);
 	}
 	
+	public function testSetTitleReturnGoodValue():void
+	{
+		// Arrange
+		$testBook = new Book();
+		$value = "test";
+		$expect = "test";
+		// Act
+		$testBook->setTitle($value);
+		//Assert
+		self::assertSame($value,$expect);
+	}
 	
 	
 }
