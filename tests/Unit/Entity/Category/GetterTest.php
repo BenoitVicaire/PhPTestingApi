@@ -1,11 +1,11 @@
 <?php
 
-namespace App\Tests\Unit\Entity;
+namespace App\Tests\Unit\Entity\Category;
 
 use PHPUnit\Framework\TestCase;
 use App\Entity\Category;
 
-class CategoryTest extends TestCase
+class GetterTest extends TestCase
 {
     public function testGetNameReturnGoodValue(): void
     {

@@ -1,0 +1,19 @@
+PHPUnit 13.4.8 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.12
+Configuration: C:\Users\Benoit\Desktop\Cours\symfony\Api_testing\phpunit.dist.xml
+
+..[41;37mF[0m.                                                                4 / 4 (100%)
+
+Time: 00:00.004, Memory: 20.00 MB
+
+There was 1 failure:
+
+1) App\Tests\Unit\Entity\Category\AddTest::testAddTwoSameCategoryReturnTwoInCollection
+Failed asserting that actual size 1 matches expected size 2.
+
+C:\Users\Benoit\Desktop\Cours\symfony\Api_testing\tests\Unit\Entity\Category\AddTest.php:50
+C:\Users\Benoit\Desktop\Cours\symfony\Api_testing\vendor\phpunit\phpunit\phpunit:104
+
+[37;41mFAILURES![0m
+[37;41mTests: 4[0m[37;41m, Assertions: 5[0m[37;41m, Failures: 1[0m[37;41m.[0m
