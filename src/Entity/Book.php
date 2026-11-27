@@ -6,6 +6,7 @@ use App\Repository\BookRepository;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\ORM\Mapping as ORM;
+use InvalidArgumentException;
 use Symfony\Component\Serializer\Attribute\Groups;
 
 #[ORM\Entity(repositoryClass: BookRepository::class)]
@@ -127,7 +128,9 @@ class Book
     {
         if (!$this->categories->contains($category)) {
             $this->categories->add($category);
-        }
+        }else{
+			throw new InvalidArgumentException("Can't have two same category");
+		}
 
         return $this;
     }

@@ -42,12 +42,11 @@ class AddTest extends TestCase
 
 	public function testAddTwoSameCategoryReturnTwoInCollection():void
 	{
+		// Expect
+		$this->expectException(\InvalidArgumentException::class);
 		// Act
 		$this->book->addCategory($this->category);
 		$this->book->addCategory($this->category);
-
-		// Assert
-		self::assertCount(2, $this->book->getCategories());
 	}
 
 	public function testRemoveOneInstanceOfCatOutOfTwoReturnOne():void{
